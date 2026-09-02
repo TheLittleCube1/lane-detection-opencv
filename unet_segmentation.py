@@ -3,7 +3,7 @@ import numpy as np
 import tensorflow as tf
 from tensorflow import keras
 
-loaded_unet = tf.keras.models.load_model("unet.h5")
+loaded_unet = tf.keras.models.load_model("UNet.h5")
 
 COLORS_BGR = np.array([
     [180, 126, 123],    # 0 Unlabeled
